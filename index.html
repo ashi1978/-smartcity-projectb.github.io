@@ -586,3 +586,874 @@
           </div>
         </div>
       </section>
+            <!-- TEAM -->
+      <div class="star-divider">*</div>
+
+      <section class="py-5 bg-white">
+        <div class="container">
+          <h2 class="section-title h3 text-center mb-2" id="teamTitle">
+            Team & Acknowledgments
+          </h2>
+
+          <p
+            class="text-center text-muted mb-4 section-subtitle"
+            id="teamSubtitle">
+          </p>
+
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="card card-soft h-100">
+                <div class="card-body">
+                  <h3 class="h6 fw-bold mb-2">
+                    Team
+                  </h3>
+
+                  <ul class="mb-0" id="teamList"></ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="card card-soft h-100">
+                <div class="card-body">
+                  <h3 class="h6 fw-bold mb-2">
+                    Acknowledgments
+                  </h3>
+
+                  <ul class="mb-3" id="ackList"></ul>
+
+                  <div class="d-flex flex-column flex-md-row gap-2 align-items-md-center justify-content-between">
+                    <div class="text-muted small" id="repoLabel">
+                      Project Repository
+                    </div>
+
+                    <a
+                      class="btn btn-sm btn-outline-primary"
+                      id="repoLink"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer">
+                      Open Repository
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-5">
+      <div class="container small">
+        <div class="row gy-4">
+          <div class="col-md-4">
+            <div class="footer-title">
+              Academic Disclaimer
+            </div>
+
+            <div
+              class="footer-disclaimer"
+              id="footerDisclaimer">
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="footer-title">
+              Links
+            </div>
+
+            <a
+              href="https://roadwayvr.com"
+              id="footerHome"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer">
+              RoadwayVR
+            </a>
+
+            <a
+              href="https://github.com/"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer">
+              GitHub
+            </a>
+          </div>
+
+          <div class="col-md-4">
+            <div class="footer-title">
+              Contact
+            </div>
+
+            <a
+              href="#"
+              id="footerEmail"
+              class="footer-link">
+              Email
+            </a>
+          </div>
+        </div>
+
+        <div class="template-credit">
+          <span id="templateCredit">
+            This academic showcase template was developed by RoadwayVR.
+          </span>
+
+          <a
+            id="templateCreditLink"
+            href="https://roadwayvr.com"
+            target="_blank"
+            rel="noopener noreferrer">
+            Learn more at RoadwayVR.com
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous">
+    </script>
+
+    <!-- Project content is embedded here so this page can run without a separate config.js file. -->
+    <script>
+
+// config.js (Students edit only this file)
+window.SITE_CONFIG = {
+  pageTitle: "3D Railway Visualization of Oshawa GO Station | Student Showcase",
+  homeUrl: "https://roadwayvr.com",
+
+  hero: {
+    profileImage: "assets/img/image1.jpg",
+    courseTag: "SMRTTECH 4SC3",
+    tagline: "Mini Project B: Stage B2",
+    studentName: "Krista McGhie, Khadija Adnan and Ayesha Mehmood",
+    program: "Automation Engineering Technology / BTech",
+    university: "McMaster University, Canada",
+    email: "mcghiek@mcmaster.ca, adnank@mcmaster.ca and mehmoa3@mcmaster.ca"
+  },
+
+  disclaimer: {
+    short:
+      "Academic project for SMRTTECH 4SC3. This is a conceptual 3D visualization for educational purposes, not an official Oshawa GO redevelopment proposal or operational assessment.",
+    long:
+      "This website presents a student-developed 3D visualization of Oshawa GO Station using AI-assisted 3D assets, Blender and Unity. The environment is a conceptual representation based on supplied course terrain and railway tracks. It does not use live railway data and should not be interpreted as an operationally validated railway simulation, an engineering design, or an official proposal endorsed by Metrolinx or the City of Oshawa.",
+    videoOverlaySuggestion:
+      "Academic Project · Conceptual 3D Visualization · Educational Use Only"
+  },
+
+  // Pink and green colour palette retained from the original website.
+  theme: {
+    heroBg: "#F5DCE6",
+    heroText: "#FFFFFF",
+    pageBg: "#FFF9F6",
+    accent: "#78917A"
+  },
+
+  dividers: {
+    dividerBg: "#DCE8D8",
+    dividerText: "#526653"
+  },
+
+  footer: {
+    footerBg: "#78917A",
+    footerText: "#FFF9F6",
+    footerBorder: "#DCE8D8",
+    homeLinkText: "RoadwayVR",
+    templateCredit:
+      "This academic showcase template was developed by RoadwayVR.",
+    templateCreditLinkText:
+      "Learn more at RoadwayVR.com",
+    templateCreditUrl:
+      "https://roadwayvr.com"
+  },
+
+  intro: {
+    projectTitleLabel: "Project Title",
+    projectTitle: "3D Railway Visualization of Oshawa GO Station: Asset Integration and Immersive Visualization",
+    heroVideo: "assets/video/video.mp4",
+    heroVideoPoster: "",
+    heroVideoAlt: "360-degree visualization preview of the proposed Oshawa GO Station railway environment",
+    videoCaption:
+      "A 360-degree visualization created in Unity, featuring the station building, raised platform, railway tracks, surrounding infrastructure and an animated locomotive with five passenger coaches."
+  },
+
+  caseStudy: {
+    title: "Introduction",
+
+    backgroundTitle: "Background & Study Area",
+    backgroundBullets: [
+      "Three-dimensional visualization helps communicate railway infrastructure and the spatial relationships between stations, platforms, tracks, buildings and surrounding features.",
+      "The project focuses on Oshawa GO Station at 915 Bloor Street West in Oshawa, Ontario, using the study-area boundary and supplied terrain and railway tracks from the course materials.",
+      "Thirteen 3D assets representing railway vehicles, station infrastructure, buildings and passenger facilities were developed in Stage B1 and integrated into Unity during Stage B2.",
+      "The completed environment is intended to help viewers examine the proposed passenger railway layout from different directions."
+    ],
+
+    problemTitle: "Problem Statement",
+    problemBullets: [
+      "Asset readiness: all thirteen 3D models must have suitable geometry, dimensions, textures and materials before they can be imported and used in Unity.",
+      "Spatial and movement coherence: the assets must be positioned and scaled appropriately in relation to the supplied terrain and railway tracks, while the locomotive and five passenger coaches follow the track path with consistent alignment and spacing.",
+      "Communication and verification: the completed environment must be presented clearly through a 360-degree video, while its visual quality, rendering performance and limitations are considered.",
+      "The project is a conceptual visualization exercise; it does not provide live railway information or validate actual railway operations."
+    ],
+
+    objectivesTitle: "Project Goal & Objectives",
+    objectivesBullets: [
+      "Prepare the 3D assets: organize and check all thirteen models, including their geometry, dimensions, materials, textures and compatibility with Unity.",
+      "Build and animate the railway environment: integrate the assets with the supplied terrain and tracks, maintain appropriate placement and alignment, and demonstrate one locomotive with five passenger coaches moving along the tracks.",
+      "Evaluate and communicate the visualization: assess the scene's appearance and rendering performance, produce a 360-degree video, and explain what the visualization communicates and what its limitations are."
+    ]
+  },
+    overview: {
+    title: "Methodology Overview",
+    subtitle: "The project combines the thirteen assets prepared in Stage B1 with the supplied RailwayVR environment and Unity tools in Stage B2.",
+    steps: [
+      {
+        title: "Step 1: 3D Asset Preparation",
+        text: "Review and organize the thirteen AI-assisted models, correct asset issues in Blender and export the prepared models as FBX files.",
+        image: "assets/img/image3.jpg"
+      },
+      {
+        title: "Step 2: Unity Environment Assembly",
+        text: "Import the FBX models and textures, then position the station, platform, buildings, vegetation and smaller infrastructure assets.",
+        image: "assets/img/image4.jpg"
+      },
+      {
+        title: "Step 3: Train Movement",
+        text: "Use the supplied MeshPathMover.cs script to animate one locomotive and five passenger coaches along the railway tracks.",
+        image: "assets/img/image5.jpg"
+      },
+      {
+        title: "Step 4: Rendering & 360° Output",
+        text: "Compare Unity rendering settings and record the completed environment using Unity Recorder for an immersive 360-degree presentation.",
+        image: "assets/img/image6.jpg"
+      }
+    ]
+  },
+
+  implementation: {
+    title: "Stage B Methodology & Implementation",
+    subtitle: "The following modules summarize the asset preparation, Unity development, train animation and final visualization work documented in the Stage B report.",
+    modules: [
+      {
+        title: "Module 1: Asset Preparation (Stage B1)",
+        bullets: [
+          { text: "Develop thirteen railway assets using ChatGPT reference images and Meshy AI, including a locomotive, passenger coach, station building, raised platform, vegetation, surrounding buildings, bench, waste bin, lamp post, fence and warning sign." },
+          { text: "Inspect geometry, dimensions, orientation, UV mapping and material assignments in Blender, then export the models in FBX format for Unity." },
+          { text: "Address Stage B1 feedback by correcting the platform and lamp post positioning, re-exporting empty FBX files for the tree and one surrounding building, and removing unwanted cubes from the station building and fence." },
+          { text: "Optimize model complexity where appropriate while retaining the recognizable appearance of each asset." }
+        ],
+        image: "assets/img/image3.jpg"
+      },
+      {
+        title: "Module 2: Unity Environment Assembly",
+        bullets: [
+          { text: "Use the supplied RailwayVR Unity project, terrain and railway tracks as the foundation for the Oshawa GO Station visualization." },
+          { text: "Organize the imported FBX models and associated textures into asset folders labelled A01 to A13, then review material settings and model appearance in Unity." },
+          { text: "Position the station building and raised platform near the tracks, and arrange surrounding buildings, trees, shrubs, benches, waste bins, lamp posts, fencing and the warning sign." },
+          { text: "Review scale, position and orientation to reduce floating, buried or overlapping objects and to keep the train movement path clear." }
+        ],
+        image: "assets/img/image4.jpg"
+      },
+      {
+        title: "Module 3: Train Animation and Testing",
+        bullets: [
+          { text: "Animate one locomotive (A01) and five passenger coaches (A02) along the supplied railway path using the provided MeshPathMover.cs script." },
+          { text: "Set the movement speed to 30 units per second and the surface offset to 0.1, as documented in the Stage B2 report." },
+          { text: "Test the animation in Unity Play Mode, checking wheel alignment with the tracks, spacing between vehicles and clearance from the platform and surrounding objects." },
+          { text: "Treat the animation as a visual demonstration of train movement rather than an operationally validated railway simulation." }
+        ],
+        image: "assets/img/image5.jpg"
+      },
+      {
+        title: "Module 4: Rendering Evaluation and 360-Degree Output",
+        bullets: [
+          { text: "Compare Unity Game view Statistics before and after changing the Directional Light Shadow Type setting to No Shadows." },
+          { text: "Record the change in rendered triangles from approximately 7.5 million before the adjustment to 2.3 million after disabling shadows, while noting the reduction in visual realism." },
+          { text: "Configure Unity Recorder to use the 360 View option at 4096 × 2048 pixels and 30 frames per second." },
+          { text: "Record approximately 900 frames to produce a 30-second 360-degree video showing the station environment and moving passenger train." }
+        ],
+        image: "assets/img/image6.jpg"
+      }
+    ]
+  },
+
+  results: {
+    title: "Results & Potential Improvements",
+    subtitle:
+      "The completed Unity scene combines thirteen prepared 3D assets with the supplied railway environment, demonstrates the movement of one locomotive and five passenger coaches, and presents the result in a 360-degree video.",
+
+    charts: {
+      left: {
+        title: "Rendering Statistics Before Optimization",
+        src: "assets/img/image6.jpg",
+        alt: "Unity Game view Statistics before disabling Directional Light shadows, showing approximately 7.5 million triangles"
+      },
+      right: {
+        title: "Rendering Statistics After Optimization",
+        src: "assets/img/image7.jpg",
+        alt: "Unity Game view Statistics after setting Directional Light Shadow Type to No Shadows, showing approximately 2.3 million triangles"
+      }
+    },
+
+    discussionTitle: "Results, Discussion & Limitations",
+    discussionBullets: [
+      "Thirteen 3D assets were prepared and integrated into the Unity railway environment. Corrections to model positioning and FBX exports helped address issues identified after Stage B1.",
+      "The completed scene represents the Oshawa GO Station environment, including the station building, raised platform, railway tracks, surrounding buildings, vegetation and smaller passenger and railway features.",
+      "One locomotive and five passenger coaches were animated along the supplied railway tracks using MeshPathMover.cs at 30 units per second with a surface offset of 0.1.",
+      "Changing the Directional Light Shadow Type to No Shadows reduced the displayed triangle count from approximately 7.5 million to 2.3 million, a reduction of about 69.3%. However, disabling shadows also reduced the visual realism of the scene.",
+      "The final 360-degree recording was produced at 4096 × 2048 pixels and 30 frames per second, using approximately 900 frames for a 30-second video.",
+      "The video allows viewers to look in different directions but does not allow free movement or interaction with individual assets. The train animation demonstrates visual movement and does not model schedules, signalling, braking or other validated railway operations.",
+      "Potential improvements include refining asset accuracy and scale, reviewing material consistency between Blender and Unity, testing additional lighting and shadow settings, and developing a more interactive environment."
+    ]
+  },
+    team: {
+    title: "Team & Acknowledgments",
+    subtitle:
+      "Group 03 — Stage B1 asset development and Stage B2 Unity visualization. Contributions are summarized from the report's team contribution tables.",
+
+    members: [
+      { name: "Krista McGhie", role: "Stage B1: locomotive-related surrounding assets including tree, shrub and surrounding buildings. Stage B2: Unity development, asset integration, railway environment assembly, train movement and 360-degree visualization." },
+      { name: "Khadija Adnan", role: "Stage B1: locomotive, passenger coach, bench and waste bin assets. Stage B2: report writing, organization, methodology documentation, results and analysis." },
+      { name: "Ayesha Mehmood", role: "Stage B1: station building, raised platform, lamp post, railway-boundary fence and warning sign assets. Stage B2: report writing, organization, project development documentation, findings and conclusions." }
+    ],
+
+    acknowledgments: [
+      "Course: SMRTTECH 4SC3 — Smart Cities and Communities, McMaster University.",
+      "Course resources: supplied RailwayVR Unity project, terrain, railway tracks, MeshPathMover.cs script and Lab 4 instructions.",
+      "Software and tools: ChatGPT, Meshy AI, Blender, Unity 6000.3.13f1 and Unity Recorder.",
+      "The project was completed for academic purposes and is not an official Oshawa GO Station or Metrolinx project."
+    ],
+
+    repoLabel: "Project Repository",
+    repoUrl: "https://github.com/ashi1978/smartcity-projecta.github.io"
+  }
+};
+    </script>
+
+    <!-- Apply config -->
+    <script>
+      const C = window.SITE_CONFIG || {};
+
+      // Theme vars
+      if (C.theme) {
+        document.documentElement.style.setProperty(
+          "--hero-bg",
+          C.theme.heroBg || "#111"
+        );
+
+        document.documentElement.style.setProperty(
+          "--hero-fg",
+          C.theme.heroText || "#fff"
+        );
+
+        document.documentElement.style.setProperty(
+          "--page-bg",
+          C.theme.pageBg || "#f8fafc"
+        );
+
+        document.documentElement.style.setProperty(
+          "--accent",
+          C.theme.accent || "#7c3aed"
+        );
+      }
+
+      if (C.dividers) {
+        document.documentElement.style.setProperty(
+          "--divider-bg",
+          C.dividers.dividerBg || "#f9f9f9"
+        );
+
+        document.documentElement.style.setProperty(
+          "--divider-text",
+          C.dividers.dividerText || "#ffffff"
+        );
+      }
+
+      if (C.footer) {
+        document.documentElement.style.setProperty(
+          "--footer-bg",
+          C.footer.footerBg || "#111"
+        );
+
+        document.documentElement.style.setProperty(
+          "--footer-text",
+          C.footer.footerText || "#fff"
+        );
+
+        document.documentElement.style.setProperty(
+          "--footer-border",
+          C.footer.footerBorder || "#222"
+        );
+      }
+
+      // Title
+      if (C.pageTitle) {
+        document.title = C.pageTitle;
+      }
+
+      const el = (id) => document.getElementById(id);
+
+      const setText = (id, val) => {
+        const x = el(id);
+
+        if (x && val != null) {
+          x.textContent = val;
+        }
+      };
+
+      const setTextOrHide = (id, val) => {
+        const x = el(id);
+
+        if (!x) {
+          return;
+        }
+
+        const v = (val ?? "").toString().trim();
+
+        if (!v) {
+          x.style.display = "none";
+          return;
+        }
+
+        x.style.display = "";
+        x.textContent = v;
+      };
+
+      const fillList = (ulId, items) => {
+        const ul = el(ulId);
+
+        if (!ul) {
+          return;
+        }
+
+        ul.innerHTML = (items || [])
+          .map((t) => `<li>${t}</li>`)
+          .join("");
+      };
+
+      // Footer links and RoadwayVR template attribution
+      const footerHome = el("footerHome");
+
+      if (footerHome) {
+        footerHome.href =
+          C.homeUrl || "https://roadwayvr.com";
+
+        footerHome.textContent =
+          C.footer?.homeLinkText || "RoadwayVR";
+      }
+
+      const templateCredit = el("templateCredit");
+      const templateCreditLink = el("templateCreditLink");
+
+      if (templateCredit) {
+        templateCredit.textContent =
+          C.footer?.templateCredit ||
+          "This academic showcase template was developed by RoadwayVR.";
+      }
+
+      if (templateCreditLink) {
+        templateCreditLink.textContent =
+          C.footer?.templateCreditLinkText ||
+          "Learn more at RoadwayVR.com";
+
+        templateCreditLink.href =
+          C.footer?.templateCreditUrl ||
+          "https://roadwayvr.com";
+      }
+
+      // Hero
+      if (C.hero) {
+        const ct = el("courseTag");
+        const tagText = (C.hero.courseTag || "").trim();
+
+        if (ct) {
+          if (tagText) {
+            ct.textContent = tagText;
+            ct.style.display = "inline-block";
+          } else {
+            ct.style.display = "none";
+          }
+        }
+
+        setText(
+          "studioTagline",
+          C.hero.tagline ||
+          "Course Project: Digital Twins for Smart Cities"
+        );
+
+        setText(
+          "studentNameLine",
+          C.hero.studentName || ""
+        );
+
+        setText(
+          "studentAffilLine",
+          [C.hero.program, C.hero.university]
+            .filter(Boolean)
+            .join(", ")
+        );
+
+        const img = el("profileImg");
+
+        if (img && C.hero.profileImage) {
+          img.src = C.hero.profileImage;
+        }
+
+        const emailLink = el("emailLink");
+
+        if (emailLink && C.hero.email) {
+          emailLink.textContent = C.hero.email;
+          emailLink.href = "mailto:" + C.hero.email;
+        }
+
+        const footerEmail = el("footerEmail");
+
+        if (footerEmail && C.hero.email) {
+          footerEmail.textContent = C.hero.email;
+          footerEmail.href = "mailto:" + C.hero.email;
+        }
+      }
+
+      // Disclaimer
+      if (C.disclaimer) {
+        setText(
+          "noticeTitle",
+          "Academic Disclaimer"
+        );
+
+        setText(
+          "noticeText",
+          C.disclaimer.short || ""
+        );
+
+        setText(
+          "footerDisclaimer",
+          C.disclaimer.short || ""
+        );
+
+        setText(
+          "disclaimerLong",
+          C.disclaimer.long || ""
+        );
+      }
+
+      // Intro (Project title + video)
+      if (C.intro) {
+        setTextOrHide(
+          "projectTitleLabel",
+          C.intro.projectTitleLabel || "Project Title"
+        );
+
+        setTextOrHide(
+          "projectTitleText",
+          C.intro.projectTitle || ""
+        );
+
+        setTextOrHide(
+          "introCaption",
+          C.intro.videoCaption || ""
+        );
+
+        const v = el("introHeroVideo");
+        const s = el("introHeroSource");
+
+        if (v && s) {
+          if (C.intro.heroVideo) {
+            s.src = C.intro.heroVideo;
+          }
+
+          if (C.intro.heroVideoPoster) {
+            v.poster = C.intro.heroVideoPoster;
+          }
+
+          if (C.intro.heroVideoAlt) {
+            v.setAttribute(
+              "aria-label",
+              C.intro.heroVideoAlt
+            );
+          }
+
+          v.load();
+
+          const tryPlay = () => {
+            v.play().catch(() => {});
+          };
+
+          v.addEventListener(
+            "canplay",
+            tryPlay,
+            { once: true }
+          );
+
+          tryPlay();
+        }
+      }
+
+      // Introduction cards
+      if (C.caseStudy) {
+        setText(
+          "caseTitle",
+          C.caseStudy.title || "Introduction"
+        );
+
+        setText(
+          "backgroundTitle",
+          C.caseStudy.backgroundTitle || "Background"
+        );
+
+        fillList(
+          "backgroundList",
+          C.caseStudy.backgroundBullets || []
+        );
+
+        setText(
+          "problemTitle",
+          C.caseStudy.problemTitle || "Problem Statement"
+        );
+
+        fillList(
+          "problemList",
+          C.caseStudy.problemBullets || []
+        );
+
+        setText(
+          "objectivesTitle",
+          C.caseStudy.objectivesTitle || "Project Objectives"
+        );
+
+        fillList(
+          "objectivesList",
+          C.caseStudy.objectivesBullets || []
+        );
+      }
+
+      // Overview steps
+      if (C.overview) {
+        setText(
+          "overviewTitle",
+          C.overview.title || "Methodology"
+        );
+
+        setTextOrHide(
+          "overviewSubtitle",
+          C.overview.subtitle || ""
+        );
+
+        const stepsRow = el("stepsRow");
+
+        if (
+          stepsRow &&
+          Array.isArray(C.overview.steps)
+        ) {
+          stepsRow.innerHTML = C.overview.steps
+            .slice(0, 4)
+            .map((step) => `
+              <div class="col">
+                <div class="text-center h-100 px-2">
+                  <img
+                    src="${step.image || ""}"
+                    alt="${step.title || ""}"
+                    class="circle-img">
+
+                  <p class="tutorial-title mt-2 mb-1">
+                    ${step.title || ""}
+                  </p>
+
+                  <p class="tutorial-text text-muted mb-0">
+                    ${step.text || ""}
+                  </p>
+                </div>
+              </div>
+            `)
+            .join("");
+        }
+      }
+
+      // Implementation modules
+      if (C.implementation) {
+        setText(
+          "implTitle",
+          C.implementation.title ||
+          "Methodology Steps (Demo Modules)"
+        );
+
+        setTextOrHide(
+          "implSubtitle",
+          C.implementation.subtitle || ""
+        );
+
+        const wrap = el("modulesContainer");
+
+        const modules = Array.isArray(
+          C.implementation.modules
+        )
+          ? C.implementation.modules.slice(0, 4)
+          : [];
+
+        if (wrap) {
+          wrap.innerHTML = modules
+            .map((m, i) => {
+              const bullets = Array.isArray(m.bullets)
+                ? m.bullets
+                : [];
+
+              const bulletHtml = bullets
+                .map((b) => `<li>${b.text || ""}</li>`)
+                .join("");
+
+              const textColOrder =
+                i % 2 === 1 ? "order-lg-2" : "";
+
+              const imgColOrder =
+                i % 2 === 1 ? "order-lg-1" : "";
+
+              return `
+                <div class="row gy-4 mb-5">
+                  <div class="col-lg-6 ${textColOrder} tutorial-text-col">
+                    <div>
+                      <h3 class="h4 mb-2">
+                        ${m.title || ""}
+                      </h3>
+
+                      <ul class="check-list">
+                        ${bulletHtml}
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-6 ${imgColOrder}">
+                    <img
+                      src="${m.image || ""}"
+                      alt="${m.title || ""}"
+                      class="img-fluid tutorial-large-img">
+                  </div>
+                </div>
+              `;
+            })
+            .join("");
+        }
+      }
+
+      // Results
+      if (C.results) {
+        setText(
+          "resultsTitle",
+          C.results.title || "Results"
+        );
+
+        setText(
+          "resultsSubtitle",
+          C.results.subtitle || ""
+        );
+
+        setText(
+          "discussionTitle",
+          C.results.discussionTitle || "Discussion"
+        );
+
+        const tbody = el("kpiTbody");
+
+        if (tbody) {
+          tbody.innerHTML = (C.results.kpis || [])
+            .map((k) => `
+              <tr>
+                <td>
+                  <strong>${k.metric || ""}</strong>
+                </td>
+
+                <td>${k.baseline || ""}</td>
+                <td>${k.improved || ""}</td>
+                <td>${k.change || ""}</td>
+                <td>${k.unit || ""}</td>
+
+                <td class="text-muted">
+                  ${k.note || ""}
+                </td>
+              </tr>
+            `)
+            .join("");
+        }
+
+        if (C.results.charts) {
+          const L = C.results.charts.left || {};
+          const R = C.results.charts.right || {};
+
+          setText(
+            "chartLeftTitle",
+            L.title || "Average Delay per Approach"
+          );
+
+          setText(
+            "chartRightTitle",
+            R.title || "Average Delay (Overall)"
+          );
+
+          const li = el("chartLeftImg");
+
+          if (li && L.src) {
+            li.src = L.src;
+            li.alt = L.alt || "";
+          }
+
+          const ri = el("chartRightImg");
+
+          if (ri && R.src) {
+            ri.src = R.src;
+            ri.alt = R.alt || "";
+          }
+        }
+
+        fillList(
+          "discussionList",
+          C.results.discussionBullets || []
+        );
+      }
+
+      // Team
+      if (C.team) {
+        setText(
+          "teamTitle",
+          C.team.title || "Team & Acknowledgments"
+        );
+
+        setText(
+          "teamSubtitle",
+          C.team.subtitle || ""
+        );
+
+        const teamList = el("teamList");
+
+        if (teamList) {
+          teamList.innerHTML = (C.team.members || [])
+            .map((m) => `
+              <li>
+                <strong>${m.name || ""}</strong>
+                — ${m.role || ""}
+              </li>
+            `)
+            .join("");
+        }
+
+        fillList(
+          "ackList",
+          C.team.acknowledgments || []
+        );
+
+        setText(
+          "repoLabel",
+          C.team.repoLabel || "Project Repository"
+        );
+
+        const repoLink = el("repoLink");
+
+        if (repoLink) {
+          repoLink.href = C.team.repoUrl || "#";
+        }
+      }
+    </script>
+  </body>
+</html>
