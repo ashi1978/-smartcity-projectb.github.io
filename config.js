@@ -1,3 +1,4 @@
+
 // config.js (Students edit only this file)
 window.SITE_CONFIG = {
   pageTitle: "Academic Digital Twin Case Study | Student Showcase",
@@ -12,10 +13,10 @@ window.SITE_CONFIG = {
     // updated tagline text (big pill)
     tagline: "Course Project: Smart Cities and Communities",
 
-    studentName: "Yohan Mohammadi",
-    program: "Program / Department",
+    studentName: "Ayesha Mehmood",
+    program: "Automation Engineering Technology/ BTech",
     university: "McMaster University, Canada",
-    email: "your.email@example.com"
+    email: "mehmoa3@mcmaster.ca"
   },
 
   disclaimer: {
@@ -40,20 +41,20 @@ window.SITE_CONFIG = {
   },
 
   footer: {
-	  footerBg: "#111111",
-	  footerText: "#ffffff",
-	  footerBorder: "#222222",
-	
-	  homeLinkText: "RoadwayVR",
-	
-	  templateCredit:
-	    "This academic showcase template was developed by RoadwayVR.",
-	
-	  templateCreditLinkText:
-	    "Learn more at RoadwayVR.com",
-	
-	  templateCreditUrl:
-	    "https://roadwayvr.com"
+    footerBg: "#111111",
+    footerText: "#ffffff",
+    footerBorder: "#222222",
+
+    homeLinkText: "RoadwayVR",
+
+    templateCredit:
+      "This academic showcase template was developed by RoadwayVR.",
+
+    templateCreditLinkText:
+      "Learn more at RoadwayVR.com",
+
+    templateCreditUrl:
+      "https://roadwayvr.com"
   },
 
   intro: {
@@ -71,26 +72,23 @@ window.SITE_CONFIG = {
 
     backgroundTitle: "Background",
     backgroundBullets: [
-			"Global freight rail is growing and remains strategically important.",
-			"Rail carries about 18% of EU inland freight, 36% in the U.S., and 27% in India.",
-			"Road dominates many freight systems, so rail often receives less attention.",
-			"In Canada, rail accounted for 10.5% of international merchandise trade value in 2024."
+      "3D visualization helps communicate railway infrastructure and its spatial relationships to audiences without a technical background.",
+      "The study focuses on Oshawa GO Station, located at 915 Bloor Street West in Oshawa, Ontario.",
+      "Thirteen 3D assets developed in Stage B1 were integrated into Unity to create a contemporary passenger railway environment."
     ],
 
     problemTitle: "Problem Statement",
     problemBullets: [
-			"Railway operations are hard to assess.",
-			"3D asset creation is time-consuming.",
-			"2D models lack immersion.",
-			"Results are difficult to communicate."
+      "Preparing thirteen 3D assets with consistent geometry, dimensions, textures, and materials for Unity integration.",
+      "Ensuring railway assets are correctly positioned and aligned with the terrain and tracks, while maintaining coordinated locomotive and coach movement.",
+      "Communicating the completed railway environment through a 360-degree visualization while considering visual quality and project limitations."
     ],
 
     objectivesTitle: "Project Objectives",
     objectivesBullets: [
-			"Simulate train scheduling, signaling, and capacity in SUMO.",
-			"Create 3D digital assets using generative AI and blender.",
-			"Create 3D rail environment and VR video in Unity.",
-			"Present results in different styles through KPIs, figures, and a showcase website."
+      "Prepare and organize thirteen 3D assets using AI-assisted modelling tools and Blender for integration into Unity.",
+      "Develop and animate a railway environment by integrating the assets with the supplied terrain and tracks, demonstrating locomotive and passenger coach movement.",
+      "Evaluate and communicate the visualization through rendering comparisons and a 360-degree video, identifying its strengths and limitations."
     ]
   },
 
@@ -99,22 +97,22 @@ window.SITE_CONFIG = {
     steps: [
       {
         title: "Step 1: Train Scheduling and Signaling (SUMO Simulation)",
-				text: "Build the rail network and test routing, signaling, and timetables.",
+        text: "Build the rail network and test routing, signaling, and timetables.",
         image: "assets/img/image2.jpg"
       },
       {
-				title: "Step 2: Digital Twin Assets Developement (Blender)",
-				text: "Create a 3D railway assets using generative AI and blender.",
+        title: "Step 2: Digital Twin Assets Developement (Blender)",
+        text: "Create a 3D railway assets using generative AI and blender.",
         image: "assets/img/image3.jpg"
       },
       {
-				title: "Step 3: Immersive VR Visualization (Unity)",
-				text: "Create a 3D railway scene and produce a VR 360-degree video.",
+        title: "Step 3: Immersive VR Visualization (Unity)",
+        text: "Create a 3D railway scene and produce a VR 360-degree video.",
         image: "assets/img/image4.jpg"
       },
       {
-				title: "Step 4: Results & Communication (Figures + Showcase Website)",
-				text: "Summarize results using figures, KPIs, and the showcase website.",
+        title: "Step 4: Results & Communication (Figures + Showcase Website)",
+        text: "Summarize results using figures, KPIs, and the showcase website.",
         image: "assets/img/image5.jpg"
       }
     ]
@@ -126,7 +124,7 @@ window.SITE_CONFIG = {
       {
         title: "Module 1: Train Scheduling & Signaling (SUMO)",
         bullets: [
-				  { text: "Build a simulated rail network in SUMO with train routing and maximum operating speed." },
+          { text: "Build a simulated rail network in SUMO with train routing and maximum operating speed." },
           { text: "Design fixed-block rail signals and define station stops along the corridor." },
           { text: "Configure timetable, scheduled departures, running time, dwell time, and headway." }
         ],
@@ -144,7 +142,7 @@ window.SITE_CONFIG = {
       {
         title: "Module 3: Immersive VR Visualization (Unity)",
         bullets: [
-				  { text: "Develop a 3D railway environment including stations, buildings, trees, and rolling stock." },
+          { text: "Develop a 3D railway environment including stations, buildings, trees, and rolling stock." },
           { text: "Configure visualization fundamentals: lighting, camera position, time of day, and scene composition." },
           { text: "Produce a VR 360-degree video output for immersive presentation and portfolio use." }
         ],
@@ -162,33 +160,33 @@ window.SITE_CONFIG = {
     ]
   },
 
-	results: {
-			title: "Results & Potential Improvements",
-			subtitle:
-				"Train schedule simulation outputs across two scenarios showing arrivals, departures, and dwell time across four stations. Results are for educational purposes only.",
+  results: {
+    title: "Results & Potential Improvements",
+    subtitle:
+      "Train schedule simulation outputs across two scenarios showing arrivals, departures, and dwell time across four stations. Results are for educational purposes only.",
 
-			charts: {
-				left: {
-					title: "Scenario 1 — Train Schedule: Arrivals, Departures & Dwell Time",
-					src: "assets/img/image6.jpg",
-					alt: "Scenario 1 train schedule chart showing arrivals and departures across S1 to S4"
-				},
-				right: {
-					title: "Scenario 2 — Train Schedule: Arrivals, Departures & Dwell Time",
-					src: "assets/img/image7.jpg",
-					alt: "Scenario 2 train schedule chart showing arrivals and departures across S1 to S4"
-				}
-			},
+    charts: {
+      left: {
+        title: "Scenario 1 — Train Schedule: Arrivals, Departures & Dwell Time",
+        src: "assets/img/image6.jpg",
+        alt: "Scenario 1 train schedule chart showing arrivals and departures across S1 to S4"
+      },
+      right: {
+        title: "Scenario 2 — Train Schedule: Arrivals, Departures & Dwell Time",
+        src: "assets/img/image7.jpg",
+        alt: "Scenario 2 train schedule chart showing arrivals and departures across S1 to S4"
+      }
+    },
 
-			discussionTitle: "Discussion",
-			discussionBullets: [
-				"Scenario 1 provides a stable baseline timetable with consistent station dwell and smooth train progression.",
-				"Scenario 2 applies a delay at S2, which then propagates to downstream stations.",
-				"Delay effects grow across frequency levels, with major increases in arrival and departure times at S3 and S4.",
-				"S1 is only slightly affected, while downstream stations absorb most of the disruption.",
-				"This demonstrates the importance of recovery time, dwell management, and operational control in rail scheduling."
-			]
-		},
+    discussionTitle: "Discussion",
+    discussionBullets: [
+      "Scenario 1 provides a stable baseline timetable with consistent station dwell and smooth train progression.",
+      "Scenario 2 applies a delay at S2, which then propagates to downstream stations.",
+      "Delay effects grow across frequency levels, with major increases in arrival and departure times at S3 and S4.",
+      "S1 is only slightly affected, while downstream stations absorb most of the disruption.",
+      "This demonstrates the importance of recovery time, dwell management, and operational control in rail scheduling."
+    ]
+  },
 
   team: {
     title: "Team & Acknowledgments",
