@@ -280,15 +280,16 @@
       .template-credit a:hover{
         color: var(--accent);
       }
+
       /* Project title sizing and centering */
       #projectTitleText{
-      font-size: clamp(0.95rem, 1.2vw, 1.25rem);
-      line-height: 1.2;
-      text-align: center !important;
-      width: 100%;
-      display: block;
-      margin-left: auto !important;
-      margin-right: auto !important;
+        font-size: clamp(0.95rem, 1.2vw, 1.25rem);
+        line-height: 1.2;
+        text-align: center !important;
+        width: 100%;
+        display: block;
+        margin-left: auto !important;
+        margin-right: auto !important;
       }
 
       section.bg-white {
@@ -306,11 +307,13 @@
       .intro-video-wrap {
         border: 2px solid #F0D5E0;
       }
+
+      /* Centre the video description */
       .video-caption {
-      text-align: center;
-      width: 100%;
-      margin: 15px auto 0;
-      display: block;
+        text-align: center;
+        width: 100%;
+        margin: 15px auto 0;
+        display: block;
       }
 
       .btn-outline-primary {
@@ -390,129 +393,135 @@
 
     <main>
 
-      <h1 class="section-title h2 mb-3" id="projectTitleText">
-        3D Railway Visualization of Oshawa GO Station: Asset Integration and Immersive Visualization
-      </h1>
+      <!-- PROJECT TITLE + INTRO VIDEO + CENTRED CAPTION -->
+      <section class="py-4 bg-white">
+        <div class="container">
 
-      <div class="intro-video-wrap">
-        <video
-          id="introHeroVideo"
-          class="intro-video"
-          autoplay
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          aria-label="Autoplay preview video (academic project)">
+          <h1 class="section-title h2 text-center mb-4" id="projectTitleText">
+            3D Railway Visualization of Oshawa GO Station: Asset Integration and Immersive Visualization
+          </h1>
 
-          <source
-            id="introHeroSource"
-            src="assets/video/video.mp4"
-            type="video/mp4">
+          <div class="intro-video-wrap">
+            <video
+              id="introHeroVideo"
+              class="intro-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Autoplay preview video (academic project)">
 
-          Your browser does not support the video tag.
-        </video>
+              <source
+                id="introHeroSource"
+                src="assets/video/video.mp4"
+                type="video/mp4">
 
-        <div class="intro-badge">
-          Academic Demo
-        </div>
-      </div>
+              Your browser does not support the video tag.
+            </video>
 
-      <p class="mt-3 mb-0 text-muted small" id="introCaption">
-        A 360-degree visualization created in Unity, featuring the station building,
-        raised platform, railway tracks, surrounding infrastructure and an animated
-        locomotive with five passenger coaches.
-      </p>
-      </div>
-    </section>
-
-    <!-- INTRODUCTION (3 CARDS) -->
-    <div class="star-divider">*</div>
-
-    <section class="py-5 bg-white">
-      <div class="container">
-        <h2 class="section-title h3 text-center mb-4" id="caseTitle">
-          Introduction
-        </h2>
-
-        <div class="row g-4">
-          <div class="col-lg-4">
-            <div class="card card-soft h-100">
-              <div class="card-body">
-                <h3 class="h5 mb-2" id="backgroundTitle">
-                  Background
-                </h3>
-                <ul class="mb-0" id="backgroundList"></ul>
-              </div>
+            <div class="intro-badge">
+              Academic Demo
             </div>
           </div>
 
-          <div class="col-lg-4">
-            <div class="card card-soft h-100">
-              <div class="card-body">
-                <h3 class="h5 mb-2" id="problemTitle">
-                  Problem Statement
-                </h3>
-                <ul class="mb-0" id="problemList"></ul>
+          <p class="video-caption mt-3 mb-0 text-muted small" id="introCaption">
+            A 360-degree visualization created in Unity, featuring the station building,
+            raised platform, railway tracks, surrounding infrastructure and an animated
+            locomotive with five passenger coaches.
+          </p>
+
+        </div>
+      </section>
+
+      <!-- INTRODUCTION (3 CARDS) -->
+      <div class="star-divider">*</div>
+
+      <section class="py-5 bg-white">
+        <div class="container">
+          <h2 class="section-title h3 text-center mb-4" id="caseTitle">
+            Introduction
+          </h2>
+
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="card card-soft h-100">
+                <div class="card-body">
+                  <h3 class="h5 mb-2" id="backgroundTitle">
+                    Background
+                  </h3>
+                  <ul class="mb-0" id="backgroundList"></ul>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="col-lg-4">
-            <div class="card card-soft h-100">
-              <div class="card-body">
-                <h3 class="h5 mb-2" id="objectivesTitle">
-                  Project Objectives
-                </h3>
-                <ul class="mb-0" id="objectivesList"></ul>
+            <div class="col-lg-4">
+              <div class="card card-soft h-100">
+                <div class="card-body">
+                  <h3 class="h5 mb-2" id="problemTitle">
+                    Problem Statement
+                  </h3>
+                  <ul class="mb-0" id="problemList"></ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="card card-soft h-100">
+                <div class="card-body">
+                  <h3 class="h5 mb-2" id="objectivesTitle">
+                    Project Objectives
+                  </h3>
+                  <ul class="mb-0" id="objectivesList"></ul>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- PIPELINE OVERVIEW -->
-    <div class="star-divider">*</div>
+      <!-- PIPELINE OVERVIEW -->
+      <div class="star-divider">*</div>
 
-    <section class="py-5 bg-white">
-      <div class="container">
-        <h2 class="section-title h3 text-center mb-2" id="overviewTitle">
-          Methodology
-        </h2>
+      <section class="py-5 bg-white">
+        <div class="container">
+          <h2 class="section-title h3 text-center mb-2" id="overviewTitle">
+            Methodology
+          </h2>
 
-        <p
-          class="text-center text-muted mb-5 section-subtitle"
-          id="overviewSubtitle"
-          style="display:none;">
-        </p>
+          <p
+            class="text-center text-muted mb-5 section-subtitle"
+            id="overviewSubtitle"
+            style="display:none;">
+          </p>
 
-        <div
-          id="stepsRow"
-          class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-5 justify-content-center">
+          <div
+            id="stepsRow"
+            class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-5 justify-content-center">
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- IMPLEMENTATION MODULES -->
-    <div class="star-divider">*</div>
+      <!-- IMPLEMENTATION MODULES -->
+      <div class="star-divider">*</div>
 
-    <section class="py-5 bg-white">
-      <div class="container">
-        <h2 class="section-title h3 text-center mb-2" id="implTitle">
-          Methodology Steps (Demo Modules)
-        </h2>
+      <section class="py-5 bg-white">
+        <div class="container">
+          <h2 class="section-title h3 text-center mb-2" id="implTitle">
+            Methodology Steps (Demo Modules)
+          </h2>
 
-        <p
-          class="text-center text-muted mb-5 section-subtitle"
-          id="implSubtitle"
-          style="display:none;">
-        </p>
+          <p
+            class="text-center text-muted mb-5 section-subtitle"
+            id="implSubtitle"
+            style="display:none;">
+          </p>
 
-        <div id="modulesContainer"></div>
-      </div>
-    </section>
-          <!-- RESULTS -->
+          <div id="modulesContainer"></div>
+        </div>
+      </section>
+
+      <!-- RESULTS -->
       <div class="star-divider">*</div>
 
       <section class="py-5 bg-light">
@@ -716,7 +725,6 @@
     <!-- Project content is embedded here so this page can run without a separate config.js file. -->
     <script>
 
-// config.js (Students edit only this file)
 window.SITE_CONFIG = {
   pageTitle: "3D Railway Visualization of Oshawa GO Station | Student Showcase",
   homeUrl: "https://roadwayvr.com",
@@ -828,7 +836,8 @@ window.SITE_CONFIG = {
       }
     ]
   },
-    implementation: {
+
+  implementation: {
     title: "Stage B Methodology & Implementation",
     subtitle: "The following modules summarize the asset preparation, Unity development, train animation and final visualization work documented in the Stage B report.",
     modules: [
@@ -995,9 +1004,11 @@ window.SITE_CONFIG = {
       const setText = (id, val) => {
         const x = el(id);
 
-        if (x && val != null) {
-          x.textContent = val;
+        if (!x) {
+          return;
         }
+
+        x.textContent = val ?? "";
       };
 
       const setTextOrHide = (id, val) => {
