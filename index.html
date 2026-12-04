@@ -33,7 +33,6 @@
       a{ color: var(--accent); }
       a:hover{ opacity: 0.85; }
 
-      /* HERO */
       .hero-banner{
         background-color: var(--hero-bg);
         color: var(--hero-fg);
@@ -77,7 +76,6 @@
         margin: 0 auto;
       }
 
-      /* Portrait */
       .hero-photo{
         width: 110px;
         height: 110px;
@@ -88,7 +86,6 @@
         margin: 1rem auto 1rem;
       }
 
-      /* Notice / disclaimer bar */
       .notice{
         border-radius: 12px;
         border: 1px solid rgba(255,255,255,0.18);
@@ -111,7 +108,6 @@
         opacity: 0.95;
       }
 
-      /* Divider */
       .star-divider{
         font-size: 0.5rem;
         color: var(--divider-text);
@@ -121,7 +117,6 @@
         margin: 0;
       }
 
-      /* Intro video */
       .intro-video-wrap{
         position: relative;
         border-radius: 12px;
@@ -165,7 +160,6 @@
         }
       }
 
-      /* Circle images */
       .circle-img{
         width: 150px;
         height: 150px;
@@ -184,7 +178,6 @@
         font-size: 0.88rem;
       }
 
-      /* Cards */
       .card-soft{
         border: 1px solid #DCE8D8;
         box-shadow: 0 8px 24px rgba(82,102,83,0.08);
@@ -192,7 +185,6 @@
         background: #EDF3E9;
       }
 
-      /* Check list */
       .check-list{
         list-style: none;
         padding-left: 0;
@@ -214,7 +206,6 @@
         font-weight: 800;
       }
 
-      /* Module layout */
       .tutorial-text-col{
         display: flex;
         flex-direction: column;
@@ -234,7 +225,6 @@
         }
       }
 
-      /* KPI table */
       .kpi-table th{
         font-weight: 800;
       }
@@ -244,7 +234,6 @@
         font-size: 0.9rem;
       }
 
-      /* Footer */
       footer{
         border-top: 1px solid var(--footer-border);
         background-color: var(--footer-bg);
@@ -272,7 +261,6 @@
         font-size: 0.9rem;
       }
 
-      /* RoadwayVR template attribution */
       .template-credit{
         margin-top: 1rem;
         padding-top: 1rem;
@@ -293,13 +281,7 @@
         color: var(--accent);
       }
 
-      /* Project title label + title sizing */
-      #projectTitleLabel{
-        font-size: 0.95rem;
-        letter-spacing: 0.12em;
-        font-weight: 700;
-      }
-
+      /* Project title sizing */
       #projectTitleText{
         font-size: clamp(0.95rem, 1.2vw, 1.25rem);
         line-height: 1.2;
@@ -328,17 +310,17 @@
         --bs-btn-hover-border-color: #78917A;
         --bs-btn-hover-color: #FFFFFF;
       }
-    
+
       .hero-banner,
       .hero-banner * {
-      color: #000000 !important;
+        color: #000000 !important;
       }
 
       .hero-banner a,
       .hero-banner a:visited,
       .hero-banner a:hover {
-    color: #000000 !important;
-    }
+        color: #000000 !important;
+      }
     </style>
   </head>
 
@@ -397,131 +379,130 @@
     </header>
 
     <main>
-    
-          <h1 class="section-title h2 mb-3" id="projectTitleText">
-            Digital Twin of an Urban Intersection Using Video-Based Demand
-            Estimation and SUMO Scenario Testing
-          </h1>
 
-          <div class="intro-video-wrap">
-            <video
-              id="introHeroVideo"
-              class="intro-video"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="metadata"
-              aria-label="Autoplay preview video (academic project)">
+      <h1 class="section-title h2 mb-3" id="projectTitleText">
+        3D Railway Visualization of Oshawa GO Station: Asset Integration and Immersive Visualization
+      </h1>
 
-              <source
-                id="introHeroSource"
-                src="assets/video/video.mp4"
-                type="video/mp4">
+      <div class="intro-video-wrap">
+        <video
+          id="introHeroVideo"
+          class="intro-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Autoplay preview video (academic project)">
 
-              Your browser does not support the video tag.
-            </video>
+          <source
+            id="introHeroSource"
+            src="assets/video/video.mp4"
+            type="video/mp4">
 
-            <div class="intro-badge">
-              Academic Demo
-            </div>
-          </div>
+          Your browser does not support the video tag.
+        </video>
 
-          <p class="mt-3 mb-0 text-muted small" id="introCaption">
-            Autoplay preview (≈20 seconds): raw video → detections/tracks →
-            SUMO baseline → signal timing scenarios → KPI comparison dashboard.
-          </p>
+        <div class="intro-badge">
+          Academic Demo
         </div>
-      </section>
+      </div>
 
-      <!-- INTRODUCTION (3 CARDS) -->
-      <div class="star-divider">*</div>
+      <p class="mt-3 mb-0 text-muted small" id="introCaption">
+        A 360-degree visualization created in Unity, featuring the station building,
+        raised platform, railway tracks, surrounding infrastructure and an animated
+        locomotive with five passenger coaches.
+      </p>
+      </div>
+    </section>
 
-      <section class="py-5 bg-white">
-        <div class="container">
-          <h2 class="section-title h3 text-center mb-4" id="caseTitle">
-            Introduction
-          </h2>
+    <!-- INTRODUCTION (3 CARDS) -->
+    <div class="star-divider">*</div>
 
-          <div class="row g-4">
-            <div class="col-lg-4">
-              <div class="card card-soft h-100">
-                <div class="card-body">
-                  <h3 class="h5 mb-2" id="backgroundTitle">
-                    Background
-                  </h3>
-                  <ul class="mb-0" id="backgroundList"></ul>
-                </div>
-              </div>
-            </div>
+    <section class="py-5 bg-white">
+      <div class="container">
+        <h2 class="section-title h3 text-center mb-4" id="caseTitle">
+          Introduction
+        </h2>
 
-            <div class="col-lg-4">
-              <div class="card card-soft h-100">
-                <div class="card-body">
-                  <h3 class="h5 mb-2" id="problemTitle">
-                    Problem Statement
-                  </h3>
-                  <ul class="mb-0" id="problemList"></ul>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-4">
-              <div class="card card-soft h-100">
-                <div class="card-body">
-                  <h3 class="h5 mb-2" id="objectivesTitle">
-                    Project Objectives
-                  </h3>
-                  <ul class="mb-0" id="objectivesList"></ul>
-                </div>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="card card-soft h-100">
+              <div class="card-body">
+                <h3 class="h5 mb-2" id="backgroundTitle">
+                  Background
+                </h3>
+                <ul class="mb-0" id="backgroundList"></ul>
               </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      <!-- PIPELINE OVERVIEW -->
-      <div class="star-divider">*</div>
+          <div class="col-lg-4">
+            <div class="card card-soft h-100">
+              <div class="card-body">
+                <h3 class="h5 mb-2" id="problemTitle">
+                  Problem Statement
+                </h3>
+                <ul class="mb-0" id="problemList"></ul>
+              </div>
+            </div>
+          </div>
 
-      <section class="py-5 bg-white">
-        <div class="container">
-          <h2 class="section-title h3 text-center mb-2" id="overviewTitle">
-            Methodology
-          </h2>
-
-          <p
-            class="text-center text-muted mb-5 section-subtitle"
-            id="overviewSubtitle"
-            style="display:none;">
-          </p>
-
-          <div
-            id="stepsRow"
-            class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-5 justify-content-center">
+          <div class="col-lg-4">
+            <div class="card card-soft h-100">
+              <div class="card-body">
+                <h3 class="h5 mb-2" id="objectivesTitle">
+                  Project Objectives
+                </h3>
+                <ul class="mb-0" id="objectivesList"></ul>
+              </div>
+            </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- IMPLEMENTATION MODULES -->
-      <div class="star-divider">*</div>
+    <!-- PIPELINE OVERVIEW -->
+    <div class="star-divider">*</div>
 
-      <section class="py-5 bg-white">
-        <div class="container">
-          <h2 class="section-title h3 text-center mb-2" id="implTitle">
-            Methodology Steps (Demo Modules)
-          </h2>
+    <section class="py-5 bg-white">
+      <div class="container">
+        <h2 class="section-title h3 text-center mb-2" id="overviewTitle">
+          Methodology
+        </h2>
 
-          <p
-            class="text-center text-muted mb-5 section-subtitle"
-            id="implSubtitle"
-            style="display:none;">
-          </p>
+        <p
+          class="text-center text-muted mb-5 section-subtitle"
+          id="overviewSubtitle"
+          style="display:none;">
+        </p>
 
-          <div id="modulesContainer"></div>
+        <div
+          id="stepsRow"
+          class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-5 justify-content-center">
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- RESULTS -->
+    <!-- IMPLEMENTATION MODULES -->
+    <div class="star-divider">*</div>
+
+    <section class="py-5 bg-white">
+      <div class="container">
+        <h2 class="section-title h3 text-center mb-2" id="implTitle">
+          Methodology Steps (Demo Modules)
+        </h2>
+
+        <p
+          class="text-center text-muted mb-5 section-subtitle"
+          id="implSubtitle"
+          style="display:none;">
+        </p>
+
+        <div id="modulesContainer"></div>
+      </div>
+    </section>
+          <!-- RESULTS -->
       <div class="star-divider">*</div>
 
       <section class="py-5 bg-light">
@@ -589,7 +570,8 @@
           </div>
         </div>
       </section>
-            <!-- TEAM -->
+
+      <!-- TEAM -->
       <div class="star-divider">*</div>
 
       <section class="py-5 bg-white">
@@ -775,7 +757,6 @@ window.SITE_CONFIG = {
   },
 
   intro: {
-    projectTitleLabel: "Project Title",
     projectTitle: "3D Railway Visualization of Oshawa GO Station: Asset Integration and Immersive Visualization",
     heroVideo: "assets/video/video.mp4",
     heroVideoPoster: "",
@@ -810,7 +791,8 @@ window.SITE_CONFIG = {
       "Evaluate and communicate the visualization: assess the scene's appearance and rendering performance, produce a 360-degree video, and explain what the visualization communicates and what its limitations are."
     ]
   },
-    overview: {
+
+  overview: {
     title: "Methodology Overview",
     subtitle: "The project combines the thirteen assets prepared in Stage B1 with the supplied RailwayVR environment and Unity tools in Stage B2.",
     steps: [
@@ -836,8 +818,7 @@ window.SITE_CONFIG = {
       }
     ]
   },
-
-  implementation: {
+    implementation: {
     title: "Stage B Methodology & Implementation",
     subtitle: "The following modules summarize the asset preparation, Unity development, train animation and final visualization work documented in the Stage B report.",
     modules: [
@@ -913,7 +894,8 @@ window.SITE_CONFIG = {
       "Potential improvements include refining asset accuracy and scale, reviewing material consistency between Blender and Unity, testing additional lighting and shadow settings, and developing a more interactive environment."
     ]
   },
-    team: {
+
+  team: {
     title: "Team & Acknowledgments",
     subtitle:
       "Group 03 — Stage B1 asset development and Stage B2 Unity visualization. Contributions are summarized from the report's team contribution tables.",
@@ -1146,11 +1128,6 @@ window.SITE_CONFIG = {
 
       // Intro (Project title + video)
       if (C.intro) {
-        setTextOrHide(
-          "projectTitleLabel",
-          C.intro.projectTitleLabel || "Project Title"
-        );
-
         setTextOrHide(
           "projectTitleText",
           C.intro.projectTitle || ""
